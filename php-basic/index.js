@@ -32,3 +32,10 @@ class Project {
   }
 }
 console.log(Project.create("Portfolio"));
+
+
+function handle(path,callback){
+    console.log(path + " -> "+callback());
+    
+}
+handle("/",()=> "Home Page");
