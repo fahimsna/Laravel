@@ -17,3 +17,13 @@ class User{
 }
 const user=new User("Fahim");
 console.log(user.name);
+
+if (project.stars>=50){
+    console.log("This is a famous project");
+}
+else if(project.stars>=10){
+    console.log("This is a popular project");
+}
+else{
+    console.log("This is a new project");
+}
