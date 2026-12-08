@@ -15,5 +15,15 @@ function greet($name)
     return "Hello " . $name;
 }
 echo greet("Fahim"."\n" );
+class User{
+    public function __construct(public $name)
+    {
+
+    }
+
+}
+$user = new User("Fahim");
+echo $user->name . "\n";
+
 
 ?>

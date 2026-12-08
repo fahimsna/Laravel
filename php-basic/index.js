@@ -15,5 +15,5 @@ class User{
         this.name=name;
     }
 }
-const user="Fahim";
-console.log(user);
+const user=new User("Fahim");
+console.log(user.name);
