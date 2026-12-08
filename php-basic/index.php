@@ -24,6 +24,13 @@ class User{
 }
 $user = new User("Fahim");
 echo $user->name . "\n";
+if ($project["stars"] >= 50) {
+    echo "This project is famous project" . "\n";
+} else if ($project["stars"] >= 10) {
+    echo "This project is popular" . "\n";
+} else {
+    echo "This project is a new project" . "\n";
+}
 
 
 ?>
