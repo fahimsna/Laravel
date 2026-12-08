@@ -1,0 +1,19 @@
+let name="Fahim";
+console.log("Hi "+ name);
+console.log(`Hi ${name}` );
+const skills=["PHP","Laravel","JavaScript"];
+const project={title:"To-do App",stars:10};
+console.log(project.title);
+skills.forEach(skill => console.log(skill));
+
+function greet(name){
+    return `Hi ${name}`;
+}
+console.log(greet("Fahim"));
+class User{
+    constructor(name){
+        this.name=name;
+    }
+}
+const user="Fahim";
+console.log(user);
