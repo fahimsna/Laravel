@@ -32,5 +32,13 @@ if ($project["stars"] >= 50) {
     echo "This project is a new project" . "\n";
 }
 
+class Project{
+    public static function create($title)
+    {
+        return "Created " . $title;
+    }
+}
+echo Project::create("Portfolio") . "\n";
+
 
 ?>
