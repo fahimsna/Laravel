@@ -40,5 +40,12 @@ class Project{
 }
 echo Project::create("Portfolio") . "\n";
 
+function handle($path, $callback)
+{
+    echo ($path . " -> ". $callback());
+}
+ handle("/", function () {
+    return "Home Page";
+});
 
 ?>
