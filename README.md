@@ -9,3 +9,4 @@ learing Laravel and comparing it with js
 7.installion neccesary things
 8.create new laravel project
 11.Home page
+12.home page with html tailwind css
