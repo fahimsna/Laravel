@@ -7,3 +7,5 @@ learing Laravel and comparing it with js
 5.scope resulation
 6.callback
 7.installion neccesary things
+8.create new laravel project
+11.Home page
